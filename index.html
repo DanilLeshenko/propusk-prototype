@@ -315,6 +315,9 @@ div.pf-li{cursor:default}
 #s-pass .nav .back{width:52px;height:40px;border-radius:20px;background:#fff;color:#353535}
 #s-pass .nav h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #s-pass .loader{top:var(--hdr,0px)}
+/* v29: стропа уходит под пилюлю Dynamic Island (у iPhone 14 Pro+ она на 11–48 px): выше 30 px сцену не рисуем; в рамке на компьютере — пилюля */
+#s-pass #stage canvas{clip-path:inset(30px 0 0 0)}
+.sbar::after{content:"";position:absolute;left:50%;top:11px;width:120px;height:35px;margin-left:-60px;border-radius:18px;background:#000}
 #s-pass .plate{flex:1 1 auto;min-height:0;height:auto;margin:0;border-radius:0;background:transparent;position:relative;overflow:hidden}
 .pd-space{flex:none;height:var(--peek)}
 #stage canvas{touch-action:none}
